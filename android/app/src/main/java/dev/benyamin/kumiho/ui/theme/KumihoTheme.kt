@@ -3,13 +3,16 @@ package dev.benyamin.kumiho.ui.theme
 import android.app.Activity
 import android.content.Context
 import android.content.ContextWrapper
+import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.material3.MaterialTheme
+import androidx.compose.material3.Shapes
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.CompositionLocalProvider
 import androidx.compose.runtime.ReadOnlyComposable
 import androidx.compose.runtime.SideEffect
 import androidx.compose.runtime.staticCompositionLocalOf
 import androidx.compose.ui.platform.LocalView
+import androidx.compose.ui.unit.dp
 import androidx.core.view.WindowCompat
 import dev.benyamin.kumiho.data.AppLanguage
 
@@ -35,9 +38,17 @@ object KumihoTheme {
         get() = LocalKumihoColors.current
 }
 
+/** گوشه‌های بسیار گرد و نرم مشابه استایل Zed Secure (Material 3 Expressive) */
+private val ZedSecureShapes = Shapes(
+    extraSmall = RoundedCornerShape(12.dp),
+    small = RoundedCornerShape(16.dp),
+    medium = RoundedCornerShape(24.dp),
+    large = RoundedCornerShape(28.dp),
+    extraLarge = RoundedCornerShape(32.dp),
+)
+
 /**
- * Applies the house palette, type scale and shapes. There is no dynamic colour
- * and no Material You: every role comes from the Go palette.
+ * Applies the house palette, type scale and shapes.
  */
 @Composable
 fun KumihoTheme(
@@ -55,7 +66,7 @@ fun KumihoTheme(
         MaterialTheme(
             colorScheme = colors.toColorScheme(),
             typography = kumihoTypography(language, font),
-            shapes = KumihoShapes,
+            shapes = ZedSecureShapes,
             content = content,
         )
     }
