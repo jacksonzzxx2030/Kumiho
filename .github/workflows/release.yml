@@ -32,10 +32,20 @@ jobs:
       - name: Set up Android toolchain
         run: bash scripts/android-setup.sh --ci
 
-      - name: Build Android APK
+      - name: Build Go AAR and Android APK
         run: |
           set -euo pipefail
           source scripts/android-env.sh
+          if [ -f scripts/android-build-aar.sh ]; then
+            bash scripts/android-build-aar.sh
+          elif [ -f scripts/android-aar.sh ]; then
+            bash scripts/android-aar.sh
+          else
+            go run golang.org/x/mobile/cmd/gomobile init
+            mkdir -p android/app/libs
+            gomobile bind -target=android -androidapi 21 -o android/app/libs/kumiho.aar ./mobile || \
+            gomobile bind -target=android -androidapi 21 -o android/app/libs/kumiho.aar .
+          fi
           cd android
           chmod +x gradlew
           ./gradlew assembleDebug --stacktrace
