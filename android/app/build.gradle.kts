@@ -1,3 +1,4 @@
+
 import java.util.Properties
 import org.jetbrains.kotlin.gradle.dsl.JvmTarget
 
@@ -52,7 +53,7 @@ android {
     ndkVersion = "28.2.13676358"
 
     defaultConfig {
-        applicationId = "dev.benyamin.kumiho"
+        applicationId = "com.zargham.net"
         minSdk = 26
         targetSdk = 36
         versionCode = kumihoVersionCode
