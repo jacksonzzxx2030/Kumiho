@@ -3,7 +3,7 @@
     <string name="app_name">Zargham net</string>
 
     <!-- Android TV. -->
-    <string name="tv_loading">Loading Zargham net…</string>
+    <string name="tv_loading">Loading Kumiho…</string>
     <string name="tv_back">Back</string>
     <string name="tv_locations_title">Locations</string>
     <string name="tv_settings_title">Settings</string>
@@ -12,10 +12,10 @@
     <string name="tv_diagnostics_facts">Android facts</string>
     <string name="tv_logs_empty">No log lines yet.</string>
     <string name="tv_channel_description">VPN status and one-press connect</string>
-    <string name="tv_channel_open_title">Open Zargham net</string>
+    <string name="tv_channel_open_title">Open Kumiho</string>
     <string name="tv_channel_open_text">See the dashboard, locations and account.</string>
     <string name="tv_channel_connect_title">Connect</string>
-    <string name="tv_channel_connect_text">Open Zargham net and connect the tunnel.</string>
+    <string name="tv_channel_connect_text">Open Kumiho and connect the tunnel.</string>
     <string name="tv_options_back_hint">Press Back to close this page.</string>
 
     <!-- Shared components. -->
@@ -23,10 +23,10 @@
 
     <!-- VPN service (T9). -->
     <string name="notification_channel_status">Connection status</string>
-    <string name="notification_channel_status_description">Shows whether Zargham net is connected and lets you disconnect.</string>
+    <string name="notification_channel_status_description">Shows whether Kumiho is connected and lets you disconnect.</string>
     <string name="notification_channel_alerts">Sign-in and connection alerts</string>
-    <string name="notification_channel_alerts_description">One-off prompts when Zargham net needs a sign-in or a connection fails. Not used for the ongoing status.</string>
-    <string name="notification_title">Zargham net</string>
+    <string name="notification_channel_alerts_description">One-off prompts when Kumiho needs a sign-in or a connection fails. Not used for the ongoing status.</string>
+    <string name="notification_title">Kumiho</string>
     <string name="notification_with_location">%1$s · %2$s</string>
     <string name="notification_uptime">Up for %1$s</string>
     <string name="notification_traffic">↑ %1$s · ↓ %2$s</string>
@@ -42,14 +42,14 @@
     <string name="notification_state_permission_needed">VPN permission needed</string>
     <string name="notification_action_disconnect">Disconnect</string>
     <string name="notification_action_open">Open</string>
-    <string name="notification_sign_in_title">Sign in to Zargham net</string>
-    <string name="notification_sign_in_text">Open Zargham net and sign in to connect.</string>
-    <string name="notification_error_title">Zargham net could not connect</string>
-    <string name="notification_error_text">Open Zargham net to try again.</string>
+    <string name="notification_sign_in_title">Sign in to Kumiho</string>
+    <string name="notification_sign_in_text">Open Kumiho and sign in to connect.</string>
+    <string name="notification_error_title">Kumiho could not connect</string>
+    <string name="notification_error_text">Open Kumiho to try again.</string>
     <string name="vpn_error_service_unavailable">The VPN service is unavailable</string>
 
     <!-- Quick Settings tile (T16). The tile is a system surface, not app UI. -->
-    <string name="tile_label">Zargham net</string>
+    <string name="tile_label">Kumiho</string>
     <string name="tile_subtitle_off">Not connected</string>
     <string name="tile_subtitle_connected">Connected</string>
     <string name="tile_subtitle_connected_location">Connected · %1$s</string>
@@ -63,16 +63,16 @@
     <string name="tile_subtitle_error">Connection error</string>
 
     <!-- Home-screen widgets (phone). -->
-    <string name="widget_toggle_label">Zargham net toggle</string>
-    <string name="widget_status_label">Zargham net status</string>
-    <string name="widget_toggle_description">Connect or disconnect Zargham net</string>
-    <string name="widget_status_description">Zargham net connection status</string>
+    <string name="widget_toggle_label">Kumiho toggle</string>
+    <string name="widget_status_label">Kumiho status</string>
+    <string name="widget_toggle_description">Connect or disconnect Kumiho</string>
+    <string name="widget_status_description">Kumiho connection status</string>
 
     <!-- Four-step setup (T10). -->
-    <string name="setup_title">Set up Zargham net</string>
+    <string name="setup_title">Set up Kumiho</string>
     <string name="setup_loading">Starting the local engine…</string>
-    <string name="setup_engine_unavailable">The local engine is unavailable. Close Zargham net and open it again.</string>
-    <string name="setup_engine_unavailable_title">Zargham net cannot start</string>
+    <string name="setup_engine_unavailable">The local engine is unavailable. Close Kumiho and open it again.</string>
+    <string name="setup_engine_unavailable_title">Kumiho cannot start</string>
     <string name="setup_step_position">Step %1$d of 4</string>
     <string name="setup_step_of_current">Step %1$d of 4: %2$s, current step</string>
     <string name="setup_step_consent">Consent</string>
@@ -84,23 +84,23 @@
     <string name="setup_finish">Finish</string>
     <string name="setup_finish_connect">Finish and connect</string>
     <string name="setup_finish_without_connect">Finish without connecting</string>
-    <string name="setup_error_title">Zargham net could not save the setup</string>
+    <string name="setup_error_title">Kumiho could not save the setup</string>
 
     <!-- Step 1: consent. -->
     <string name="consent_title">Before you connect</string>
-    <string name="consent_intro">Zargham net runs a VPN on this phone. While it is connected, the traffic of the apps that use the tunnel goes to a Zargham net proxy server, and that server reaches the sites you asked for. This is what keeps your address away from those sites and what makes the tunnel work.</string>
+    <string name="consent_intro">Kumiho runs a VPN on this phone. While it is connected, the traffic of the apps that use the tunnel goes to a Kumiho proxy server, and that server reaches the sites you asked for. This is what keeps your address away from those sites and what makes the tunnel work.</string>
     <string name="consent_future">Android asks for VPN permission in a later step. Nothing is routed until you grant it and connect.</string>
     <string name="consent_local_title">What stays on this phone</string>
-    <string name="consent_local_tokens">Your Firefox Account tokens are written only to Zargham net\'s private app storage. Android backup and device transfer are turned off for this app, so they are never copied off the phone.</string>
+    <string name="consent_local_tokens">Your Firefox Account tokens are written only to Kumiho\'s private app storage. Android backup and device transfer are turned off for this app, so they are never copied off the phone.</string>
     <string name="consent_local_data">Settings, the server list and the connection logs are local files in the same private storage. A log leaves the phone only when you share it yourself.</string>
-    <string name="consent_local_no_telemetry">There is no telemetry, no analytics and no crash reporting. Nothing is sent to the Zargham net developers.</string>
+    <string name="consent_local_no_telemetry">There is no telemetry, no analytics and no crash reporting. Nothing is sent to the Kumiho developers.</string>
     <string name="consent_proxy_title">Local proxies</string>
-    <string name="consent_proxy_text">While the tunnel is up, Zargham net also listens on this phone\'s loopback interface for its local SOCKS5 proxy, and for its local HTTP proxy when you turn that on. Any app on this phone can use them, so treat them as device-wide. Other devices on your network cannot reach them.</string>
-    <string name="consent_accept">I understand what Zargham net routes, and that I am responsible for what I send through it.</string>
+    <string name="consent_proxy_text">While the tunnel is up, Kumiho also listens on this phone\'s loopback interface for its local SOCKS5 proxy, and for its local HTTP proxy when you turn that on. Any app on this phone can use them, so treat them as device-wide. Other devices on your network cannot reach them.</string>
+    <string name="consent_accept">I understand what Kumiho routes, and that I am responsible for what I send through it.</string>
 
     <!-- Step 2: sign in. -->
     <string name="sign_in_browser">Continue in browser</string>
-    <string name="sign_in_browser_note">Recommended. Mozilla signs you in on its own site; Zargham net receives only the finished sign-in.</string>
+    <string name="sign_in_browser_note">Recommended. Mozilla signs you in on its own site; Kumiho receives only the finished sign-in.</string>
     <string name="sign_in_intro">Or sign in with your Firefox Account password. The password goes straight to Firefox Accounts.</string>
     <string name="sign_in_browser_waiting_title">Finish signing in</string>
     <string name="sign_in_browser_waiting_text">Finish signing in using the browser window. This screen updates automatically; if it finishes elsewhere, paste the redirect URL below.</string>
@@ -109,7 +109,7 @@
     <string name="sign_in_email_submit">Continue with email</string>
     <string name="sign_in_password_title">Enter your password</string>
     <string name="sign_in_password_label">Password</string>
-    <string name="sign_in_password_note">The password goes straight to Firefox Accounts and is not stored by Zargham net.</string>
+    <string name="sign_in_password_note">The password goes straight to Firefox Accounts and is not stored by Kumiho.</string>
     <string name="sign_in_password_submit">Sign in</string>
     <string name="sign_in_code_title">Enter the code</string>
     <string name="sign_in_code_label">Verification code</string>
@@ -127,7 +127,7 @@
     <string name="sign_in_link_title">Check your email</string>
     <string name="sign_in_link_text">Firefox Accounts sent a confirmation link to %1$s. Open it, then come back here.</string>
     <string name="sign_in_link_waiting">Waiting for the link to be confirmed…</string>
-    <string name="sign_in_link_polling">Zargham net checks again every 3 seconds while this screen is open.</string>
+    <string name="sign_in_link_polling">Kumiho checks again every 3 seconds while this screen is open.</string>
     <string name="sign_in_recheck">Re-check</string>
     <string name="sign_in_signed_title">Signed in</string>
     <string name="sign_in_signed_as">Signed in as %1$s</string>
@@ -142,34 +142,34 @@
 
     <!-- Step 3: Android permissions. -->
     <string name="permissions_title">Android permissions</string>
-    <string name="permissions_intro">Two Android permissions make the tunnel usable. You can finish setup without either of them; Zargham net asks again when you connect.</string>
+    <string name="permissions_intro">Two Android permissions make the tunnel usable. You can finish setup without either of them; Kumiho asks again when you connect.</string>
     <string name="permissions_vpn_title">VPN permission</string>
     <string name="permissions_vpn_text">Android asks you to approve a VPN before any app can carry traffic. Granting it now saves a prompt on your first connect.</string>
     <string name="permissions_vpn_action">Allow VPN</string>
     <string name="permissions_vpn_granted">Granted</string>
     <string name="permissions_vpn_missing">Not granted</string>
-    <string name="permissions_vpn_denied">Android did not grant the VPN permission. You can still finish setup; Zargham net asks again when you connect.</string>
+    <string name="permissions_vpn_denied">Android did not grant the VPN permission. You can still finish setup; Kumiho asks again when you connect.</string>
     <string name="permissions_notifications_title">Notifications</string>
-    <string name="permissions_notifications_text">Zargham net shows a status notification while the tunnel is up, with a Disconnect action. Without it the tunnel still runs; Android just cannot show the status or the action.</string>
+    <string name="permissions_notifications_text">Kumiho shows a status notification while the tunnel is up, with a Disconnect action. Without it the tunnel still runs; Android just cannot show the status or the action.</string>
     <string name="permissions_notifications_action">Allow notifications</string>
     <string name="permissions_notifications_settings">Open notification settings</string>
     <string name="permissions_notifications_granted">Allowed</string>
     <string name="permissions_notifications_missing">Not allowed</string>
-    <string name="permissions_notifications_denied">Notifications are turned off for Zargham net. You can allow them in Android settings at any time.</string>
+    <string name="permissions_notifications_denied">Notifications are turned off for Kumiho. You can allow them in Android settings at any time.</string>
     <string name="permissions_note">Both permissions can be changed later in Android settings.</string>
 
     <!-- Step 4: Always-on guidance. -->
     <string name="always_on_heading">Always-on and lockdown</string>
     <string name="always_on_always_title">Always-on VPN</string>
-    <string name="always_on_always_text">When Always-on VPN is on, Android starts Zargham net whenever no VPN is connected, and Zargham net connects if you are signed in. If you are signed out it asks you to sign in instead of connecting.</string>
+    <string name="always_on_always_text">When Always-on VPN is on, Android starts Kumiho whenever no VPN is connected, and Kumiho connects if you are signed in. If you are signed out it asks you to sign in instead of connecting.</string>
     <string name="always_on_lockdown_title">Lockdown</string>
-    <string name="always_on_lockdown_text">Lockdown is stricter: Android blocks all traffic while Zargham net is not connected. Zargham net shows the real state and never works around it.</string>
+    <string name="always_on_lockdown_text">Lockdown is stricter: Android blocks all traffic while Kumiho is not connected. Kumiho shows the real state and never works around it.</string>
     <string name="always_on_row_state">Android state</string>
     <string name="always_on_state_on">On</string>
     <string name="always_on_state_off">Off</string>
     <string name="always_on_open_settings">Open Android VPN settings</string>
     <string name="always_on_connect_hint">You are signed in and the VPN permission is granted, so Finish can connect straight away.</string>
-    <string name="always_on_connect_hint_needs_vpn">Connect now needs the VPN permission: grant it when Zargham net asks on your first connect.</string>
+    <string name="always_on_connect_hint_needs_vpn">Connect now needs the VPN permission: grant it when Kumiho asks on your first connect.</string>
     <string name="always_on_connect_hint_needs_sign_in">Connect now needs a signed-in Firefox Account. Finish, then sign in from Account.</string>
     <string name="always_on_connect_hint_needs_both">Connect now needs the VPN permission and a signed-in Firefox Account. Finish, then grant it and sign in.</string>
     <string name="always_on_finish_note">Finish saves the setup and opens the dashboard.</string>
@@ -195,8 +195,8 @@
     <string name="dashboard_cancel_connect">Cancel</string>
     <string name="dashboard_connecting_cancel_hint">Press the power button to cancel.</string>
     <string name="dashboard_loading">Connecting to the local engine…</string>
-    <string name="dashboard_engine_unavailable_title">Zargham net cannot start</string>
-    <string name="dashboard_engine_unavailable">The local engine is unavailable. Close Zargham net and open it again.</string>
+    <string name="dashboard_engine_unavailable_title">Kumiho cannot start</string>
+    <string name="dashboard_engine_unavailable">The local engine is unavailable. Close Kumiho and open it again.</string>
 
     <!-- Dashboard cards. -->
     <string name="dashboard_location_title">Location</string>
@@ -235,7 +235,7 @@
 
     <!-- Dashboard compact location picker. -->
     <string name="dashboard_picker_recommended">Recommended</string>
-    <string name="dashboard_picker_recommended_text">The closest server, chosen by Zargham net</string>
+    <string name="dashboard_picker_recommended_text">The closest server, chosen by Kumiho</string>
     <string name="dashboard_picker_saved">Saved location</string>
     <string name="dashboard_picker_loading">Loading locations…</string>
     <string name="dashboard_picker_failed_title">Locations did not load</string>
@@ -250,9 +250,9 @@
     <string name="dashboard_notice_reload">Reload</string>
     <string name="dashboard_notice_guide">Open guide</string>
     <string name="dashboard_notice_dismiss">Dismiss</string>
-    <string name="dashboard_message_sign_in">Zargham net needs a signed-in Firefox Account to connect.</string>
+    <string name="dashboard_message_sign_in">Kumiho needs a signed-in Firefox Account to connect.</string>
     <string name="dashboard_message_unavailable">The VPN service is unavailable.</string>
-    <string name="dashboard_message_permission_denied">Android did not grant the VPN permission. Zargham net cannot connect without it.</string>
+    <string name="dashboard_message_permission_denied">Android did not grant the VPN permission. Kumiho cannot connect without it.</string>
     <string name="dashboard_message_refresh_failed">The status did not refresh.</string>
     <string name="dashboard_message_connect_failed">The connect command failed.</string>
     <string name="dashboard_message_disconnect_failed">The disconnect command failed.</string>
@@ -262,15 +262,15 @@
 
     <!-- Dashboard lockdown disconnect explanation. -->
     <string name="dashboard_lockdown_title">Disconnect under lockdown?</string>
-    <string name="dashboard_lockdown_text">Android blocks all traffic while Zargham net is disconnected. It may restart the tunnel on its own, but until it connects again, apps on this phone have no network access.</string>
+    <string name="dashboard_lockdown_text">Android blocks all traffic while Kumiho is disconnected. It may restart the tunnel on its own, but until it connects again, apps on this phone have no network access.</string>
     <string name="dashboard_lockdown_open_settings">Open VPN settings</string>
     <string name="dashboard_lockdown_confirm">Disconnect</string>
     <string name="dashboard_lockdown_cancel">Keep connected</string>
 
     <!-- Locations (T12). -->
     <string name="locations_loading">Loading locations…</string>
-    <string name="locations_engine_unavailable_title">Zargham net cannot start</string>
-    <string name="locations_engine_unavailable">The local engine is unavailable. Close Zargham net and open it again.</string>
+    <string name="locations_engine_unavailable_title">Kumiho cannot start</string>
+    <string name="locations_engine_unavailable">The local engine is unavailable. Close Kumiho and open it again.</string>
     <string name="locations_search_label">Search locations</string>
     <string name="locations_search_placeholder">Country, city, server, or protocol</string>
     <string name="locations_search_clear">Clear search</string>
@@ -310,10 +310,654 @@
 
     <!-- Settings (T13). -->
     <string name="settings_loading">Loading settings…</string>
-    <string name="settings_engine_unavailable_title">Zargham net cannot start</string>
-    <string name="settings_engine_unavailable">The local engine is unavailable. Close Zargham net and open it again.</string>
+    <string name="settings_engine_unavailable_title">Kumiho cannot start</string>
+    <string name="settings_engine_unavailable">The local engine is unavailable. Close Kumiho and open it again.</string>
     <string name="settings_load_failed_title">Settings did not load</string>
     <string name="settings_retry">Retry</string>
     <string name="settings_dismiss">Dismiss</string>
     <string name="settings_message_refresh_failed">Settings did not refresh. The values below are the last ones loaded.</string>
+    <string name="settings_message_refresh_after_save_failed">The change was saved, but the settings could not be reloaded.</string>
+    <string name="settings_launch_failed">Android could not open that settings page.</string>
+    <string name="settings_launch_failed_dismiss">Dismiss</string>
+
+    <string name="settings_group_account">Account</string>
+    <string name="settings_group_app">Kumiho app</string>
+    <string name="language_title">Language</string>
+    <string name="language_hint">App language; changes immediately</string>
+    <string name="language_system">System</string>
+    <string name="language_english">English</string>
+    <string name="language_persian">فارسی</string>
+    <string name="language_system_note">System language: %1$s</string>
+    <string name="language_failed">Couldn\'t save the language.</string>
+    <string name="settings_group_connection">Connection</string>
+    <string name="settings_group_region">Region</string>
+    <string name="settings_group_android_vpn">Android VPN</string>
+    <string name="settings_group_advanced">Advanced</string>
+    <string name="settings_group_summary_app">Version %1$s</string>
+    <string name="settings_group_summary_update">Update %1$s available</string>
+    <string name="settings_group_summary_connection">Kill switch %1$s · Autoconnect %2$s</string>
+    <string name="settings_group_summary_region">Relay %1$s · Locked %2$s</string>
+    <string name="settings_group_summary_android">Always-on %1$s · Lockdown %2$s</string>
+    <string name="settings_group_summary_account_signed_in">Signed in</string>
+    <string name="settings_group_summary_appearance">%1$s · %2$s · Glass %3$s</string>
+    <string name="settings_summary_configured">configured</string>
+    <string name="settings_summary_not_configured">not configured</string>
+    <string name="settings_label_allow_locked">Allow locked locations</string>
+    <string name="settings_hint_allow_locked">Show servers marked locked for your account.</string>
+    <string name="settings_label_relay_url">Control-plane relay</string>
+    <string name="settings_hint_relay_url">Used only after HTTP 451; it does not proxy the browser sign-in page.</string>
+    <string name="settings_placeholder_relay_url">https://relay.example.com</string>
+    <string name="settings_label_relay_token">Relay token (optional)</string>
+    <string name="settings_hint_relay_token">Optional shared secret; stored on this device only.</string>
+    <string name="settings_relay_token_not_set">Not set</string>
+    <string name="settings_relay_token_set">Set</string>
+    <string name="settings_relay_token_set_action">Set</string>
+    <string name="settings_relay_token_replace_action">Replace</string>
+    <string name="settings_clear">Clear</string>
+    <string name="settings_label_relay_test">Test relay</string>
+    <string name="settings_hint_relay_test">Sends one control-plane probe through the relay.</string>
+    <string name="settings_relay_test_action">Test</string>
+    <string name="settings_relay_testing">Testing…</string>
+    <string name="settings_relay_ok">Relay OK</string>
+    <string name="settings_relay_ok_latency">Relay OK — %1$.0f ms</string>
+    <string name="settings_relay_rejected">Relay rejected the token</string>
+    <string name="settings_label_blocked_region">Blocked region</string>
+    <string name="settings_hint_blocked_region">Try Prepare first; another VPN or the relay are fallbacks.</string>
+    <string name="settings_open_guide">Open guide</string>
+    <string name="settings_relay_unreachable">Relay unreachable</string>
+    <string name="settings_relay_unreachable_detail">Relay unreachable: %1$s</string>
+    <string name="settings_advanced_hint">Proxy and low-level engine settings</string>
+    <string name="settings_expand">Expand</string>
+    <string name="settings_collapse">Collapse</string>
+
+    <string name="settings_theme_title">Theme</string>
+    <string name="settings_theme_hint">Kumiho\'s colour theme; changes immediately</string>
+    <string name="settings_theme_light">Light</string>
+    <string name="settings_font_title">Font</string>
+    <string name="settings_font_hint">The Kumiho interface font; changes immediately</string>
+    <string name="settings_font_app">App font</string>
+    <string name="settings_font_system">System font</string>
+    <string name="settings_theme_dark">Dark</string>
+    <string name="settings_theme_oled">OLED</string>
+    <string name="settings_accent_title">Accent</string>
+    <string name="settings_accent_hint">One accent at a time; changes immediately</string>
+    <string name="settings_accent_blue">Blue</string>
+    <string name="settings_accent_teal">Teal</string>
+    <string name="settings_accent_green">Green</string>
+    <string name="settings_accent_orange">Orange</string>
+    <string name="settings_accent_rose">Rose</string>
+    <string name="settings_accent_violet">Violet</string>
+    <string name="settings_appearance_title">Appearance</string>
+    <string name="settings_appearance_info">Themes use Material Design 3 color roles, so every screen follows your choice.</string>
+    <string name="settings_themes_eyebrow">Themes</string>
+    <string name="settings_theme_light_desc">The default light theme for daylight</string>
+    <string name="settings_theme_dark_desc">A calm dark theme for low light</string>
+    <string name="settings_theme_oled_desc">Pure-black OLED theme for night sessions</string>
+    <string name="settings_accent_description">Recolors primary, secondary and tertiary and tints the surfaces. Blue is the default.</string>
+    <string name="settings_font_description">The bundled app font or the platform UI font.</string>
+    <string name="settings_font_sample">Aa 123</string>
+    <string name="settings_glass_panel_title">Glass</string>
+    <string name="settings_glass_title">Glass effects</string>
+    <string name="settings_glass_hint">Translucent panels over a soft backdrop. Turn off for flat, opaque surfaces.</string>
+
+    <string name="settings_version_title">Version</string>
+    <string name="settings_version_hint">The app and engine installed on this phone</string>
+    <string name="settings_version_app">Kumiho %1$s</string>
+    <string name="settings_version_engine">Engine %1$s</string>
+    <string name="settings_update_title">Software updates</string>
+    <string name="settings_update_check">Check for updates</string>
+    <string name="settings_update_hint">Release builds check GitHub at launch and on tap; downloads only after you agree</string>
+    <string name="settings_update_checking">Checking…</string>
+    <string name="settings_update_up_to_date">Kumiho is up to date</string>
+    <string name="settings_update_available">Kumiho %1$s is available</string>
+    <string name="settings_update_open">Open release page</string>
+    <string name="settings_update_release">Release page</string>
+    <string name="settings_update_install">Update now</string>
+    <string name="settings_update_downloading">Downloading… %1$d%%</string>
+    <string name="settings_update_ready">The update is downloaded and verified.</string>
+    <string name="settings_update_install_ready">Install update</string>
+    <string name="settings_update_installing">Installing… finish the Android prompt.</string>
+    <string name="settings_update_installed">Kumiho %1$s is installed.</string>
+    <string name="settings_update_retry">Retry</string>
+    <string name="settings_update_failed">The update check failed.</string>
+
+    <string name="settings_notifications_title">Notifications</string>
+    <string name="settings_notifications_hint">Kumiho shows the connection status and a Disconnect action while the tunnel is up</string>
+    <string name="settings_notifications_allowed">Allowed</string>
+    <string name="settings_notifications_missing">Not allowed</string>
+    <string name="settings_notifications_open">Open notification settings</string>
+    <string name="settings_battery_title">Battery optimization</string>
+    <string name="settings_battery_hint">Android may stop background work while Kumiho is optimized</string>
+    <string name="settings_battery_unrestricted">Unrestricted</string>
+    <string name="settings_battery_optimized">Optimized</string>
+    <string name="settings_battery_restricted">Restricted</string>
+    <string name="settings_battery_unknown">Unknown</string>
+    <string name="settings_battery_open">Open battery settings</string>
+    <string name="settings_always_on_title">Always-on VPN</string>
+    <string name="settings_always_on_hint">Android starts Kumiho\'s VPN when this is on; Kumiho never changes it itself</string>
+    <string name="settings_always_on_state_on">On</string>
+    <string name="settings_always_on_state_off">Off</string>
+    <string name="settings_always_on_open">Open Android VPN settings</string>
+
+    <string name="settings_split_title">Split tunneling</string>
+    <string name="settings_split_hint">Choose which apps use the tunnel. Changes apply on the next connect.</string>
+    <string name="settings_split_summary_off">Off</string>
+    <plurals name="settings_split_summary_exclude">
+        <item quantity="one">Excluding %1$d app</item>
+        <item quantity="other">Excluding %1$d apps</item>
+    </plurals>
+    <plurals name="settings_split_summary_include">
+        <item quantity="one">Including %1$d app</item>
+        <item quantity="other">Including %1$d apps</item>
+    </plurals>
+
+    <string name="settings_bypass_title">Keep connections outside the tunnel</string>
+    <string name="settings_bypass_hint">Keeps LAN and other already-bypassed connections open when Kumiho connects or disconnects. Normal traffic still uses the tunnel, but apps that deliberately bind to Wi-Fi or mobile data can bypass it. Android lockdown still overrides this; applies on the next connect.</string>
+    <string name="settings_bypass_reconnect">The tunnel is up. Reconnect to apply this setting.</string>
+    <string name="settings_bypass_lockdown">Lockdown is on, so Android still closes connections when the VPN changes.</string>
+    <string name="settings_bypass_load_failed">This setting could not be loaded, so it stays off.</string>
+    <string name="settings_bypass_save_failed">This setting could not be saved. The previous value is still in use.</string>
+
+    <string name="split_back">Back to settings</string>
+    <string name="split_apply_note">Changes are saved immediately and apply on the next connect.</string>
+    <string name="split_reconnect">The tunnel is up. Reconnect to apply this selection.</string>
+    <string name="split_off_hint">Every app uses the tunnel. Kumiho itself always stays outside.</string>
+    <string name="split_empty_include_warning">No apps are included yet, so every app will use the tunnel. Select at least one app to limit the tunnel to those apps.</string>
+    <string name="split_mode_off_title">Off</string>
+    <string name="split_mode_off_description">Every app uses the tunnel.</string>
+    <string name="split_mode_exclude_title">Exclude apps</string>
+    <string name="split_mode_exclude_description">Selected apps bypass the tunnel; everything else uses it.</string>
+    <string name="split_mode_include_title">Include apps</string>
+    <string name="split_mode_include_description">Only selected apps use the tunnel; everything else bypasses it.</string>
+    <plurals name="split_selected_apps">
+        <item quantity="one">%1$d app selected</item>
+        <item quantity="other">%1$d apps selected</item>
+    </plurals>
+    <string name="split_off_pick_mode">Choose Exclude or Include to pick apps.</string>
+    <string name="split_system_apps">System apps</string>
+    <string name="split_search_label">Search apps</string>
+    <string name="split_search_clear">Clear search</string>
+    <string name="split_kumiho_locked">Always outside</string>
+    <string name="split_loading">Loading split-tunnel settings…</string>
+    <string name="split_load_failed_title">Split tunneling is unavailable</string>
+    <string name="split_load_failed_hint">Your selection is still stored; retry to load it.</string>
+    <string name="split_apps_loading">Loading apps…</string>
+    <string name="split_apps_failed_title">The app list could not be read</string>
+    <string name="split_apps_empty">No apps are installed.</string>
+    <string name="split_apps_no_match">No apps match “%1$s”.</string>
+
+    <string name="settings_cidr_label">IPv4 CIDRs</string>
+    <string name="settings_cidr_hint">One or more IPv4 CIDRs separated by commas, for example 10.0.0.0/8. A bare address becomes /32. IPv6 is always blackholed and cannot be excluded.</string>
+    <string name="settings_cidr_dns_note">The tunnel DNS host 10.8.0.2 always stays routed, even inside an excluded range.</string>
+
+    <string name="settings_label_kill_switch">Kill switch</string>
+    <string name="settings_label_autoconnect">Autoconnect</string>
+    <string name="settings_label_mtu">MTU</string>
+    <string name="settings_label_socks_port">SOCKS port</string>
+    <string name="settings_label_exit_check">Exit check</string>
+    <string name="settings_label_doh_provider">DoH provider</string>
+    <string name="settings_label_dns_upstream">DNS upstream</string>
+    <string name="settings_label_allow_lan">Allow LAN</string>
+    <string name="settings_label_edge_address">Edge address</string>
+    <string name="settings_label_upstream_proxy">Upstream proxy</string>
+    <string name="settings_label_exclude_cidrs">Exclude CIDRs</string>
+    <string name="settings_label_tls_split">TLS split</string>
+    <string name="settings_label_http_proxy">HTTP proxy</string>
+    <string name="settings_label_http_proxy_port">HTTP proxy port</string>
+    <string name="settings_label_solve_challenges">Solve challenges</string>
+    <string name="settings_label_keepalive_profile">Keepalive profile</string>
+    <string name="settings_label_log_level">Log level</string>
+    <string name="settings_label_redact_targets">Redact targets</string>
+
+    <string name="settings_hint_kill_switch">Android\'s lockdown blocks all traffic while the tunnel is down. Kumiho shows the OS state and never changes it.</string>
+    <string name="settings_hint_autoconnect">Android starts Kumiho\'s VPN through Always-on. The engine\'s desktop autoconnect value is not used here.</string>
+    <string name="settings_hint_mtu">Tunnel MTU. Applies on the next connect.</string>
+    <string name="settings_hint_socks_port">Loopback SOCKS5 listener port. Applies on the next connect.</string>
+    <string name="settings_hint_exit_check">Probe the public exit IP after connecting. Applies on the next connect.</string>
+    <string name="settings_hint_doh_provider">In-tunnel DNS-over-HTTPS resolver. Applies on the next connect.</string>
+    <string name="settings_hint_dns_upstream">Resolver IP for DoH; empty uses the provider default. Applies on the next connect.</string>
+    <string name="settings_hint_allow_lan">When on, RFC1918 private, link-local and multicast ranges bypass the tunnel. The tunnel DNS 10.8.0.2 always stays inside. Applies on the next connect.</string>
+    <string name="settings_hint_edge_address">Pins the Fastly edge IP; empty resolves normally. Applies on the next connect.</string>
+    <string name="settings_hint_upstream_proxy">Chains the edge connection through a proxy URL; empty connects directly. Applies on the next connect.</string>
+    <string name="settings_hint_exclude_cidrs">Extra IPv4 ranges that bypass the tunnel. A bare address becomes /32 and host bits are masked. IPv6 is always blackholed. Applies on the next connect.</string>
+    <string name="settings_hint_tls_split">Splits the TLS ClientHello across writes. Applies on the next connect.</string>
+    <string name="settings_hint_http_proxy">Loopback HTTP/CONNECT proxy through the tunnel. Any app on this phone can use it. Applies on the next connect.</string>
+    <string name="settings_hint_http_proxy_port">Loopback HTTP proxy listener port. Applies on the next connect.</string>
+    <string name="settings_hint_solve_challenges">Solves Firefox Accounts and edge challenges automatically. Applies immediately.</string>
+    <string name="settings_hint_keepalive_profile">Keepalive ping timeout profile. Applies on the next connect.</string>
+    <string name="settings_hint_log_level">Minimum level recorded in the log ring. Applies immediately.</string>
+    <string name="settings_hint_redact_targets">Masks hostnames and IPs in log messages. Applies immediately.</string>
+
+    <string name="settings_placeholder_provider_default">(provider default)</string>
+    <string name="settings_placeholder_resolve">(resolve normally)</string>
+    <string name="settings_placeholder_direct">(direct)</string>
+    <string name="settings_placeholder_none">(none)</string>
+
+    <string name="settings_kill_switch_lockdown">Lockdown</string>
+    <string name="settings_kill_switch_always_on">Always-on only</string>
+    <string name="settings_kill_switch_off">Off</string>
+    <string name="settings_autoconnect_on">On (Always-on)</string>
+    <string name="settings_autoconnect_off">Off</string>
+    <string name="settings_android_vpn_explanation">Android owns kill switch and autoconnect on this phone. Lockdown is the real kill switch; Always-on is what starts Kumiho. The engine\'s desktop values are not used here.</string>
+    <string name="settings_open_vpn_settings">Open Android VPN settings</string>
+    <string name="settings_on">On</string>
+    <string name="settings_off">Off</string>
+
+    <string name="settings_apply">Apply</string>
+    <string name="settings_cancel">Cancel</string>
+    <string name="settings_applying">Applying…</string>
+    <string name="settings_overridden">Overridden</string>
+    <string name="settings_reset">Reset</string>
+    <string name="settings_reset_label">Reset %1$s</string>
+    <string name="settings_editor_title">%1$s</string>
+
+    <string name="settings_validation_number">Enter a whole number.</string>
+    <string name="settings_validation_range">Enter a number from %1$d to %2$d.</string>
+    <string name="settings_validation_option">Choose one of the listed options.</string>
+    <string name="settings_validation_cidr">“%1$s” is not an IPv4 CIDR.</string>
+    <string name="settings_validation_cidr_ipv6">IPv6 is always blackholed. Enter an IPv4 CIDR.</string>
+    <string name="settings_validation_cidr_too_broad">This would exclude the whole IPv4 internet. Enter a narrower range.</string>
+    <string name="settings_validation_read_only">This setting is managed by Android.</string>
+    <string name="settings_validation_apply_failed">The engine rejected this value:</string>
+
+    <string name="settings_option_debug">Debug</string>
+    <string name="settings_option_info">Info</string>
+    <string name="settings_option_warn">Warning</string>
+    <string name="settings_option_error">Error</string>
+    <string name="settings_option_automatic">Automatic</string>
+    <string name="settings_option_cloudflare">Cloudflare</string>
+    <string name="settings_option_google">Google</string>
+    <string name="settings_option_quad9">Quad9</string>
+    <string name="settings_option_off">Off</string>
+    <string name="settings_option_first_byte">First byte</string>
+    <string name="settings_option_sni">SNI</string>
+    <string name="settings_option_standard">Standard</string>
+    <string name="settings_option_slow">Slow</string>
+
+    <!-- Diagnostics (T15). -->
+    <string name="diagnostics_loading">Running diagnostics…</string>
+    <string name="diagnostics_engine_unavailable_title">Kumiho cannot start</string>
+    <string name="diagnostics_engine_unavailable">The local engine is unavailable. Close Kumiho and open it again.</string>
+    <string name="diagnostics_launch_failed">Android could not open that settings page.</string>
+    <string name="diagnostics_load_failed_title">Diagnostics did not finish</string>
+    <string name="diagnostics_dismiss">Dismiss</string>
+    <string name="diagnostics_summary_title">Diagnostics</string>
+    <string name="diagnostics_report_meta">%1$s · %2$s</string>
+    <string name="diagnostics_report_today">Today, %1$s</string>
+    <string name="diagnostics_report_host">%1$s · %2$s</string>
+    <string name="diagnostics_summary" tools:ignore="PluralsCandidate">%1$d&#160;failed · %2$d&#160;warnings · %3$d&#160;skipped</string>
+    <string name="diagnostics_group_checks">Checks</string>
+    <string name="diagnostics_health_title">Health check</string>
+    <string name="diagnostics_last_run">Last run %1$s</string>
+    <plurals name="diagnostics_check_count">
+        <item quantity="one">%1$s check</item>
+        <item quantity="other">%1$s checks</item>
+    </plurals>
+    <string name="diagnostics_count_failed">Failed</string>
+    <string name="diagnostics_count_warnings">Warnings</string>
+    <string name="diagnostics_count_passed">Passed</string>
+    <string name="diagnostics_count_skipped">Skipped</string>
+    <string name="diagnostics_group_attention">Needs attention</string>
+    <string name="diagnostics_group_not_checked">Not checked now</string>
+    <string name="diagnostics_group_passed">Passed</string>
+    <string name="diagnostics_summary_counts">%1$s&#160;checks · %2$s&#160;failed · %3$s&#160;warnings · %4$s&#160;passed · %5$s&#160;skipped</string>
+    <string name="diagnostics_remediation">Fix: %1$s</string>
+    <string name="diagnostics_rerun">Re-run</string>
+    <string name="diagnostics_rerunning">Running…</string>
+    <string name="diagnostics_copy_all">Copy details</string>
+    <string name="diagnostics_copied">The report was copied to the clipboard.</string>
+    <string name="diagnostics_reset">Reset local state…</string>
+    <string name="diagnostics_resetting">Resetting…</string>
+    <string name="diagnostics_reset_title">Reset local state?</string>
+    <string name="diagnostics_reset_text">This clears the cached server list, the log ring and the failure counters. Your Firefox Account and its tokens stay signed in.</string>
+    <string name="diagnostics_reset_confirm">Reset</string>
+    <string name="diagnostics_reset_cancel">Cancel</string>
+    <string name="diagnostics_reset_done">Local state was reset.</string>
+    <string name="diagnostics_reset_failed">The local state could not be reset.</string>
+
+    <string name="diagnostics_service_title">VPN service</string>
+    <string name="diagnostics_row_device">Device</string>
+    <string name="diagnostics_row_sdk">SDK</string>
+    <string name="diagnostics_row_service">Service</string>
+    <string name="diagnostics_row_vpn_permission">VPN permission</string>
+    <string name="diagnostics_row_engine">Engine state</string>
+    <string name="diagnostics_row_service_running">Service running</string>
+    <string name="diagnostics_row_always_on">Always-on VPN</string>
+    <string name="diagnostics_row_lockdown">Lockdown</string>
+    <string name="diagnostics_row_notifications">Notifications</string>
+    <string name="diagnostics_row_battery">Battery optimization</string>
+    <string name="diagnostics_row_network">Network</string>
+    <string name="diagnostics_row_dns">DNS servers</string>
+    <string name="diagnostics_row_private_dns">Private DNS</string>
+    <string name="diagnostics_row_ports">Local ports</string>
+    <string name="diagnostics_row_clock">Clock skew</string>
+    <string name="diagnostics_row_endpoints">Endpoints</string>
+    <string name="diagnostics_ports_value">SOCKS %1$s · HTTP %2$s</string>
+    <string name="diagnostics_check_vpn_permission">VPN permission</string>
+    <string name="diagnostics_not_started">Not started</string>
+    <string name="diagnostics_not_reported">Not reported</string>
+    <string name="diagnostics_battery_optimized">Optimized</string>
+    <string name="diagnostics_battery_unrestricted">Unrestricted</string>
+    <string name="diagnostics_private_dns_hostname">Hostname</string>
+    <string name="diagnostics_private_dns_opportunistic">Opportunistic</string>
+    <string name="diagnostics_private_dns_off">Off</string>
+    <string name="diagnostics_yes">Yes</string>
+    <string name="diagnostics_no">No</string>
+    <string name="diagnostics_on">On</string>
+    <string name="diagnostics_off">Off</string>
+    <string name="diagnostics_allowed">Allowed</string>
+    <string name="diagnostics_not_allowed">Not allowed</string>
+    <string name="diagnostics_available">Available</string>
+    <string name="diagnostics_unavailable">Unavailable</string>
+    <string name="diagnostics_listening">Listening</string>
+    <string name="diagnostics_not_listening">Not listening</string>
+    <string name="diagnostics_status_ok">OK</string>
+    <string name="diagnostics_status_warn">Warn</string>
+    <string name="diagnostics_status_fail">Fail</string>
+    <string name="diagnostics_status_skip">Skip</string>
+    <string name="diagnostics_status_unknown">Unknown</string>
+    <!-- The count is intentionally count-agnostic copy; a plural table would
+         force a different sentence for one and many without changing meaning. -->
+    <string name="diagnostics_split_excluding" tools:ignore="PluralsCandidate">Excluding %1$d app(s)</string>
+    <string name="diagnostics_split_including" tools:ignore="PluralsCandidate">Including %1$d app(s)</string>
+    <string name="diagnostics_split_hint">Changes apply on the next connect.</string>
+    <string name="diagnostics_open_vpn_settings">Open Android VPN settings</string>
+    <string name="diagnostics_open_notification_settings">Open notification settings</string>
+    <string name="diagnostics_open_battery_settings">Open battery settings</string>
+
+    <!-- Logs (T15). -->
+    <string name="logs_loading">Loading the log…</string>
+    <string name="logs_engine_unavailable_title">Kumiho cannot start</string>
+    <string name="logs_engine_unavailable">The local engine is unavailable. Close Kumiho and open it again.</string>
+    <string name="logs_load_failed_title">The log did not load</string>
+    <string name="logs_dismiss">Dismiss</string>
+    <string name="logs_search_label">Search the log</string>
+    <string name="logs_search_clear">Clear</string>
+    <string name="logs_filter_all">All</string>
+    <string name="logs_filter_debug">Debug</string>
+    <string name="logs_filter_info">Info</string>
+    <string name="logs_filter_warn">Warn</string>
+    <string name="logs_filter_error">Error</string>
+    <string name="logs_follow">Follow</string>
+    <string name="logs_clear">Clear</string>
+    <string name="logs_clearing">Clearing…</string>
+    <string name="logs_share">Share</string>
+    <string name="logs_share_title">Share log file</string>
+    <string name="logs_health_live">Live log</string>
+    <string name="logs_health_following">Following</string>
+    <string name="logs_health_paused">Paused</string>
+    <string name="logs_health_latest">Latest %1$s</string>
+    <string name="logs_problems_only">Problems only</string>
+    <plurals name="logs_health_errors">
+        <item quantity="one">error</item>
+        <item quantity="other">errors</item>
+    </plurals>
+    <plurals name="logs_health_warnings">
+        <item quantity="one">warning</item>
+        <item quantity="other">warnings</item>
+    </plurals>
+    <plurals name="logs_health_entries">
+        <item quantity="one">entry</item>
+        <item quantity="other">entries</item>
+    </plurals>
+    <string name="logs_export_failed">The log file could not be shared.</string>
+    <string name="logs_copy">Copy</string>
+    <string name="logs_copy_hint">Tap a line to copy it</string>
+    <string name="logs_copied">The line was copied to the clipboard.</string>
+    <string name="logs_cleared">The log was cleared.</string>
+    <string name="logs_clear_failed">The log could not be cleared.</string>
+    <string name="logs_empty_title">No log lines</string>
+    <string name="logs_empty_message">The engine has not logged anything yet. Connect or change a setting to produce entries.</string>
+    <string name="logs_no_match">No line matches “%1$s” at this level.</string>
+    <string name="logs_cap" tools:ignore="PluralsCandidate">Showing the newest %1$d lines. Older lines are in the exported file until the ring rotates.</string>
+
+    <!-- Account (T15). -->
+    <string name="account_loading">Loading your account…</string>
+    <string name="account_retry">Retry</string>
+    <string name="account_dismiss">Dismiss</string>
+    <string name="account_timeout">The account did not respond within 35 seconds. The last known details are still shown.</string>
+    <string name="account_load_failed">The account details did not load.</string>
+    <string name="account_refresh_failed">The account details did not refresh. The last known details are still shown.</string>
+    <string name="account_sign_out_failed">Signing out failed.</string>
+    <string name="account_signed_out_title">Not signed in</string>
+    <string name="account_signed_out_text">Sign in with your Firefox Account to use Kumiho.</string>
+    <string name="account_signed_in_note">Signed in to your Firefox Account.</string>
+    <string name="account_notice_information">Information</string>
+    <string name="account_sign_out">Sign out</string>
+    <string name="account_signing_out">Signing out…</string>
+    <string name="account_sign_out_note">Signing out clears the tokens, asks Firefox Accounts to revoke this device\'s session, and disconnects the tunnel.</string>
+    <string name="account_sign_out_title">Sign out of Firefox Accounts?</string>
+    <string name="account_sign_out_text">Your tokens are cleared and the tunnel disconnects. Kumiho also asks Firefox Accounts to revoke this device\'s browser session; if that request fails, sign-out still completes locally. You can sign in again at any time.</string>
+    <string name="account_sign_out_confirm">Sign out</string>
+    <string name="account_sign_out_cancel">Cancel</string>
+    <string name="account_accounts_title">Accounts</string>
+    <string name="account_accounts_hint">Up to five. Tap a row to make that account active.</string>
+    <string name="account_add">Add</string>
+    <string name="account_add_title">Add account</string>
+    <string name="account_add_text">Use a browser or a password. Both add the account to this device.</string>
+    <string name="account_add_browser">Continue in browser</string>
+    <string name="account_add_password">Use password</string>
+    <string name="account_add_dismiss">Cancel</string>
+    <string name="account_add_cancel">Cancel adding this account</string>
+    <string name="account_add_password_title">Add with password</string>
+    <string name="account_method_browser">Browser</string>
+    <string name="account_method_password">Password</string>
+    <string name="account_reauth_required">Sign-in expired</string>
+    <string name="account_actions">Account actions</string>
+    <string name="tv_account_manage">Manage</string>
+    <string name="account_use">Use this account</string>
+    <string name="account_reauth">Re-authenticate</string>
+    <string name="account_rename">Rename</string>
+    <string name="account_remove">Remove</string>
+    <string name="account_browser_title">Finish signing in</string>
+    <string name="account_browser_hint">This screen updates automatically. If sign-in finishes elsewhere, paste the redirect URL below.</string>
+    <string name="account_rename_title">Rename account</string>
+    <string name="account_rename_label">Label</string>
+    <string name="account_rename_confirm">Save</string>
+    <string name="account_rename_cancel">Cancel</string>
+    <string name="account_remove_title">Remove account?</string>
+    <string name="account_remove_text">Remove %1$s from this device? Its tokens are deleted.</string>
+    <string name="account_remove_active_text">Remove %1$s? %2$s will become the active account.</string>
+    <string name="account_remove_confirm">Remove</string>
+    <string name="account_remove_cancel">Cancel</string>
+    <string name="account_sign_out_all">Sign out all</string>
+    <string name="account_sign_out_all_text">All accounts are removed and their tokens cleared. Kumiho also asks Firefox Accounts to revoke their browser sessions; a failed revocation never blocks the local sign-out. The tunnel disconnects.</string>
+    <string name="account_accounts_failed">The account list did not load.</string>
+    <string name="account_action_failed">The account action failed.</string>
+    <string name="account_no_browser">No browser is available. Use password, or paste the redirect URL if you can finish signing in elsewhere.</string>
+
+    <!-- Shared browser sign-in waiting card. -->
+    <string name="browser_waiting_open">Open again</string>
+    <string name="browser_waiting_paste_show">Paste redirect URL instead</string>
+    <string name="browser_waiting_paste_hide">Hide redirect URL field</string>
+    <string name="browser_waiting_paste_label">Redirect URL</string>
+    <string name="browser_waiting_paste_continue">Continue</string>
+    <string name="browser_waiting_paste_required">Paste the complete redirect URL from the browser.</string>
+    <string name="browser_waiting_use_password">Use password</string>
+    <string name="browser_waiting_cancel">Cancel</string>
+    <string name="browser_waiting_fallback">The in-app browser is unavailable. Finish signing in with your browser, then paste the redirect URL here.</string>
+
+    <!-- Mozilla account WebView (v0.6.0). -->
+    <string name="account_webview_title">Mozilla account</string>
+    <string name="account_webview_close">Close</string>
+    <string name="account_webview_loading">Loading Mozilla sign-in…</string>
+    <string name="account_webview_error_title">Sign-in page did not load</string>
+    <string name="account_webview_error_text">The Mozilla account page could not be loaded.</string>
+    <string name="account_webview_paste_hint">Close this screen and paste the redirect URL on the sign-in screen if sign-in does not finish.</string>
+
+    <string name="more_title">More</string>
+
+    <!-- Blocked region guide (v0.11.0). -->
+    <string name="guide_title">Blocked region</string>
+    <string name="guide_close">Close guide</string>
+    <string name="guide_check_title">This network</string>
+    <string name="guide_checking">Checking Mozilla\'s hosts…</string>
+    <string name="guide_check_clear">Mozilla\'s hosts are reachable from this network.</string>
+    <string name="guide_check_blocked">%1$d of Mozilla\'s hosts answer HTTP 451 from this network.</string>
+    <string name="guide_check_error">Could not check Mozilla\'s hosts: %1$s</string>
+    <string name="guide_recheck">Recheck</string>
+    <string name="guide_status_blocked">blocked</string>
+    <string name="guide_status_unknown">unknown</string>
+    <string name="guide_status_reachable">reachable</string>
+    <string name="guide_pass_title">Prepared pass</string>
+    <string name="guide_pass_ready">Pass ready — valid for %1$s. If you used another VPN, turn it off, then connect.</string>
+    <string name="guide_pass_expired">The prepared pass expired. Prepare again.</string>
+    <string name="guide_prepare">Prepare</string>
+    <string name="guide_preparing">Preparing…</string>
+    <string name="guide_prepare_done">Prepared. The server list, profile and pass are ready.</string>
+    <string name="guide_requires_sign_in">Sign in first, then prepare.</string>
+    <string name="guide_disconnect_first">Disconnect first, then prepare.</string>
+    <string name="guide_connect">Connect</string>
+    <string name="guide_option_one">Option 1: Try Prepare now (recommended)</string>
+    <string name="guide_hero_eyebrow">Option 1 · Recommended</string>
+    <string name="guide_hero_sign_in_title">Sign in to continue</string>
+    <string name="guide_hero_ready_title">Your pass is ready</string>
+    <string name="guide_hero_expired_title">The pass expired</string>
+    <string name="guide_hero_no_pass_title">Prepare a pass</string>
+    <string name="guide_prepare_again">Prepare again</string>
+    <string name="guide_dashboard">Dashboard</string>
+    <string name="guide_network_title">Network check</string>
+    <string name="guide_pass_note">The pass is bound to this account and expires after ten minutes.</string>
+    <string name="guide_option_one_step1">Sign in to Kumiho with the Firefox account that has the VPN. Password sign-in works on blocked networks.</string>
+    <string name="guide_option_one_step2">Choose Prepare. Kumiho tries Mozilla\'s reachable sibling hosts and Guardian\'s alternate path.</string>
+    <string name="guide_option_one_step3">If the pass is ready, choose Connect.</string>
+    <string name="guide_option_one_note">If Prepare still reports HTTP 451, use another VPN or your own relay below.</string>
+    <string name="guide_option_two">Option 2: I have another VPN</string>
+    <string name="guide_option_two_step1">Turn on your other VPN.</string>
+    <string name="guide_option_two_step2">Sign in to Kumiho with the Firefox account that has the VPN.</string>
+    <string name="guide_option_two_step3">Choose Prepare. Kumiho fetches the server list, your profile, then the pass.</string>
+    <string name="guide_option_two_step4">When the pass is ready, turn the other VPN off.</string>
+    <string name="guide_option_two_step5">Choose Connect. Kumiho keeps renewing through its own tunnel.</string>
+    <string name="guide_option_two_note">You need the other VPN again only if Kumiho stays off for more than 10 minutes.</string>
+    <string name="guide_option_three">Option 3: Use your own relay</string>
+    <string name="guide_option_three_intro">Set the relay URL here or in Settings → Region. The token is optional. The relay only handles blocked Mozilla requests.</string>
+    <string name="guide_relay_url">Relay URL</string>
+    <string name="guide_relay_save_url">Save URL</string>
+    <string name="guide_relay_token">Relay token (optional)</string>
+    <string name="guide_relay_save_token">Save token</string>
+    <string name="guide_relay_test">Test relay</string>
+    <string name="guide_relay_testing">Testing…</string>
+    <string name="guide_relay_ok">Relay OK</string>
+    <string name="guide_relay_ok_latency">Relay OK — %1$.0f ms</string>
+    <string name="guide_relay_rejected">Relay rejected the token</string>
+    <string name="guide_relay_unreachable">Relay unreachable: %1$s</string>
+    <string name="guide_relay_note">Only blocked Mozilla requests use the relay; VPN traffic never does.</string>
+    <string name="guide_browser_note">Browser sign-in still needs another VPN or another device; the relay does not proxy the browser page.</string>
+    <string name="guide_close_to_sign_in">Close this guide to sign in, then prepare.</string>
+
+    <!-- Shared shell and error copy (T12). -->
+    <string name="common_retry">Retry</string>
+    <string name="common_back">Back</string>
+    <string name="theme_unavailable">Theme unavailable</string>
+    <string name="error_generic_title">Something went wrong</string>
+    <string name="error_summary_bad_request">That request was not understood.</string>
+    <string name="error_summary_not_implemented">This version of Kumiho does not support that action.</string>
+    <string name="error_summary_not_authenticated">Sign in and try again.</string>
+    <string name="error_summary_forbidden">This account is not allowed to do that.</string>
+    <string name="error_summary_unsupported_setting">That setting is not supported.</string>
+    <string name="error_summary_internal">Kumiho hit an internal error.</string>
+    <string name="error_summary_protocol">Kumiho and the engine could not agree on the protocol.</string>
+    <string name="error_summary_engine">The local engine failed.</string>
+    <string name="error_summary_closed">The connection to the engine closed.</string>
+    <string name="error_summary_generic">Something went wrong.</string>
+
+    <!-- Shell destinations and placeholders. -->
+    <string name="nav_home">Home</string>
+    <string name="nav_locations">Locations</string>
+    <string name="nav_settings">Settings</string>
+    <string name="nav_more">More</string>
+    <string name="nav_logs">Logs</string>
+    <string name="nav_diagnostics">Diagnostics</string>
+    <string name="placeholder_dashboard_waiting">The engine client is not wired yet. The dashboard arrives with it.</string>
+    <string name="placeholder_route_waiting">Not connected. This screen arrives with the engine client.</string>
+    <string name="placeholder_locations_waiting">Not connected. Location data arrives with the engine client.</string>
+    <string name="placeholder_settings_waiting">Engine settings arrive with the engine client.</string>
+
+    <!-- Android TV shell and waiting copy. -->
+    <string name="tv_more_subtitle">Logs and diagnostics</string>
+    <string name="tv_more_back_hint">Press Back to return to the previous screen.</string>
+    <string name="tv_dashboard_loading">Loading the VPN service…</string>
+    <string name="tv_dashboard_unavailable">The VPN service is unavailable</string>
+    <string name="diagnostics_facts_device">Device %1$s · SDK %2$s · Engine %3$s</string>
+    <string name="diagnostics_facts_permission">VPN permission %1$s · Always-on %2$s · Lockdown %3$s</string>
+    <string name="diagnostics_facts_notifications">Notifications %1$s · Battery optimized %2$s · Network %3$s</string>
+    <string name="diagnostics_facts_dns">DNS %1$s · Private DNS %2$s</string>
+    <string name="diagnostics_facts_ports">SOCKS listening %1$s · HTTP proxy listening %2$s</string>
+    <string name="diagnostics_facts_service">Service %1$s · Split %2$s</string>
+    <string name="diagnostics_service_bound">bound</string>
+    <string name="diagnostics_service_not_bound">not bound</string>
+    <string name="diagnostics_split_off">off</string>
+
+    <!-- Browser sign-in fallback copy. -->
+    <string name="browser_waiting_error_start">Browser sign-in did not start.</string>
+    <string name="browser_waiting_error_no_id">The engine did not return a sign-in id.</string>
+    <string name="browser_waiting_error_failed">Browser sign-in failed.</string>
+    <string name="browser_waiting_error_unexpected_step">The engine returned an unexpected sign-in step.</string>
+    <string name="browser_waiting_paste_failed">The redirect URL could not be submitted.</string>
+
+    <!-- Manual update check failures. -->
+    <string name="settings_update_failure_installed">The installed version is not a version number.</string>
+    <string name="settings_update_failure_network">The update check could not reach GitHub.</string>
+    <string name="settings_update_failure_http">GitHub answered HTTP %1$d.</string>
+    <string name="settings_update_failure_malformed">GitHub sent a release that could not be read.</string>
+    <string name="settings_update_failure_no_release">GitHub has no published release.</string>
+    <string name="settings_update_failure_missing_tag">GitHub\'s latest release has no version tag.</string>
+    <string name="settings_update_failure_invalid_tag">GitHub\'s latest release tag is not a version number.</string>
+    <string name="settings_update_failure_download">The update could not be downloaded.</string>
+    <string name="settings_update_failure_checksum">The downloaded update failed its SHA-256 check.</string>
+    <string name="settings_update_failure_apk">The downloaded file is not a valid Kumiho update.</string>
+    <string name="settings_update_failure_install">Android could not open its installer.</string>
+
+    <!-- Shared field and sheet accessibility. -->
+    <string name="field_error_invalid">Invalid value</string>
+    <string name="sheet_drag_handle">Sheet drag handle</string>
+
+    <string name="update_prompt_title">Kumiho %1$s is available</string>
+    <string name="update_prompt_body">Download and install the update from GitHub? Your accounts and settings stay.</string>
+    <string name="update_prompt_release_body">This release has no APK asset. Open the release page to download it.</string>
+    <string name="update_prompt_update">Update</string>
+    <string name="update_prompt_later">Later</string>
+    <string name="update_prompt_open">Open release page</string>
+    <string name="update_prompt_downloading">Downloading… %1$d%%</string>
+    <string name="update_prompt_ready_title">Ready to install</string>
+    <string name="update_prompt_ready_body">Android will ask you to confirm the install. Kumiho keeps your accounts and settings.</string>
+    <string name="update_prompt_allow_body">Android needs permission to install apps from Kumiho. Allow it in the next screen, then return here.</string>
+    <string name="update_prompt_install">Install</string>
+    <string name="update_prompt_allow">Allow installs</string>
+    <string name="update_prompt_installing_title">Installing…</string>
+    <string name="update_prompt_installing_body">Finish the Android install prompt.</string>
+    <string name="update_prompt_installed_title">Update installed</string>
+    <string name="update_prompt_installed_body">Kumiho %1$s is installed. Close the app and open it again.</string>
+    <string name="update_prompt_close">Close</string>
+    <string name="update_prompt_cancel">Cancel</string>
+    <string name="update_prompt_launch_failed">Android could not open the installer.</string>
+
+    <string name="dashboard_uptime_label">Uptime</string>
+    <string name="dashboard_saved_location">Saved location</string>
+    <string name="dashboard_traffic_title">Traffic</string>
+    <string name="dashboard_traffic_live">Live</string>
+    <string name="dashboard_traffic_offline">Offline</string>
+    <string name="dashboard_connection_title">Connection</string>
+    <string name="locations_pinging_progress">Pinging %1$d of %2$d…</string>
+    <string name="logs_level_label">Log level</string>
+    <string name="logs_more_actions">More log actions</string>
+    <string name="logs_clear_log">Clear log</string>
+    <string name="diagnostics_verdict_clear">All clear</string>
+    <string name="diagnostics_support">%1$s passed · %2$s</string>
+    <plurals name="diagnostics_attention_count">
+        <item quantity="one">%1$s needs attention</item>
+        <item quantity="other">%1$s need attention</item>
+    </plurals>
+    <string name="diagnostics_section_passed">Passed checks</string>
+    <string name="update_prompt_download">Download update</string>
+    <string name="update_prompt_from">from %1$s</string>
+    <string name="split_apps_label">Apps</string>
+    <string name="split_mode_off_segment">Off</string>
+    <string name="split_mode_exclude_segment">Exclude</string>
+    <string name="split_mode_include_segment">Include</string>
+    <string name="update_prompt_available_title">Update available</string>
+    <string name="guide_remaining">remaining</string>
+    <string name="guide_hero_ready_copy">If you used another VPN, turn it off, then connect.</string>
+    <string name="guide_alternatives">Alternatives</string>
+    <string name="guide_selected">Selected</string>
 </resources>
