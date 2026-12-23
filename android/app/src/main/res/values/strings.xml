@@ -27,9 +27,9 @@
     <string name="notification_channel_alerts">Sign-in and connection alerts</string>
     <string name="notification_channel_alerts_description">One-off prompts when Zargham net needs a sign-in or a connection fails. Not used for the ongoing status.</string>
     <string name="notification_title">Zargham net</string>
-    <string name="notification_with_location">%1$s · \%2$s</string>
+    <string name="notification_with_location">%1$s · %2$s</string>
     <string name="notification_uptime">Up for %1$s</string>
-    <string name="notification_traffic">↑ %1$s · ↓ \%2$s</string>
+    <string name="notification_traffic">↑ %1$s · ↓ %2$s</string>
     <string name="notification_state_off">Not connected</string>
     <string name="notification_state_connected">Connected</string>
     <string name="notification_state_proxy_only">Proxy only</string>
@@ -74,7 +74,7 @@
     <string name="setup_engine_unavailable">The local engine is unavailable. Close Zargham net and open it again.</string>
     <string name="setup_engine_unavailable_title">Zargham net cannot start</string>
     <string name="setup_step_position">Step %1$d of 4</string>
-    <string name="setup_step_of_current">Step %1$d of 4: \%2$s, current step</string>
+    <string name="setup_step_of_current">Step %1$d of 4: %2$s, current step</string>
     <string name="setup_step_consent">Consent</string>
     <string name="setup_step_sign_in">Sign in</string>
     <string name="setup_step_permissions">Access</string>
@@ -201,7 +201,7 @@
     <!-- Dashboard cards. -->
     <string name="dashboard_location_title">Location</string>
     <string name="dashboard_location_recommended">Recommended</string>
-    <string name="dashboard_location_country_city">%1$s · \%2$s</string>
+    <string name="dashboard_location_country_city">%1$s · %2$s</string>
     <string name="dashboard_location_default_hint">Closest server chosen for you</string>
     <string name="dashboard_location_change">Change</string>
     <string name="dashboard_down">Down</string>
@@ -315,4 +315,5 @@
     <string name="settings_load_failed_title">Settings did not load</string>
     <string name="settings_retry">Retry</string>
     <string name="settings_dismiss">Dismiss</string>
-    <string name="settings_message_refresh_failed">Settings did not refresh. The values below are the last ones loaded.</
+    <string name="settings_message_refresh_failed">Settings did not refresh. The values below are the last ones loaded.</string>
+</resources>
