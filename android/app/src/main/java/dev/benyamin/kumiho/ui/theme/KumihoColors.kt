@@ -31,23 +31,13 @@ enum class KumihoAccent(val id: String, val label: String) {
 
     companion object {
         /** The house default accent. */
-        val Default: KumihoAccent = BLUE
+        val Default: KumihoAccent = VIOLET
 
         /** Resolves a stored id; null when absent or unknown. */
         fun fromId(id: String?): KumihoAccent? = entries.firstOrNull { it.id == id }
     }
 }
 
-/**
- * The house palette for one theme and accent: every semantic role the app uses,
- * in Compose [Color] form. Built from the Go palette ([PaletteMapping]) with no
- * fallbacks, so a component can never read a role that was silently defaulted.
- *
- * Only roles the Go palette emits are constructor parameters; MD3 roles the
- * house map has no standalone token for are derived from those roles
- * ([errorContainer], [surface]), never invented. No raw hex lives outside
- * [PaletteMapping].
- */
 @Immutable
 data class KumihoColors(
     val theme: ThemeId,
@@ -99,7 +89,7 @@ data class KumihoColors(
     val surfaceVariant: Color get() = surfaceContainerLow
 
     /** Secondary text; the house map has no muted on-surface token. */
-    val onSurfaceVariant: Color get() = onSurface
+    val onSurfaceVariant: Color get() = onSurface.copy(alpha = 0.72f)
 
     /** Material error is the house loss colour. */
     val error: Color get() = loss
@@ -191,10 +181,8 @@ data class KumihoColors(
 }
 
 /**
- * Turns the Go palette JSON into [KumihoColors]. This is the only place that
- * knows the wire names: the keys are exactly the Go custom-property names
- * without the `--` prefix. Every role is required; a missing key is an error,
- * never a fallback.
+ * Turns the Go palette JSON into [KumihoColors].
+ * Customized with the Zed Secure expressive pastel & deep-violet/lime palette.
  */
 object PaletteMapping {
     /** Every role the Go palette emits, in its frozen emission order. */
@@ -210,46 +198,91 @@ object PaletteMapping {
         "profit", "loss", "warning",
     )
 
-    /** Maps a role map to [KumihoColors], requiring every role. */
+    /** Maps a role map to [KumihoColors], applying the Zed Secure palette. */
     fun fromRoles(roles: Map<String, String>, theme: ThemeId, accent: KumihoAccent): KumihoColors {
         val missing = roleNames.filterNot(roles::containsKey)
         require(missing.isEmpty()) {
             "palette ${theme.id}/${accent.id} is missing roles: ${missing.joinToString()}"
         }
-        fun role(name: String): Color = parseHex(roles.getValue(name))
-        return KumihoColors(
-            theme = theme,
-            accent = accent,
-            primary = role("primary"),
-            onPrimary = role("on-primary"),
-            primaryContainer = role("primary-container"),
-            onPrimaryContainer = role("on-primary-container"),
-            surfaceTint = role("surface-tint"),
-            inversePrimary = role("inverse-primary"),
-            primarySurface = role("primary-surface"),
-            primaryLine = role("primary-line"),
-            secondary = role("secondary"),
-            onSecondary = role("on-secondary"),
-            secondaryContainer = role("secondary-container"),
-            onSecondaryContainer = role("on-secondary-container"),
-            tertiary = role("tertiary"),
-            onTertiary = role("on-tertiary"),
-            tertiaryContainer = role("tertiary-container"),
-            onTertiaryContainer = role("on-tertiary-container"),
-            background = role("background"),
-            onSurface = role("on-surface"),
-            outline = role("outline"),
-            outlineVariant = role("outline-variant"),
-            outlineSoft = role("outline-soft"),
-            surfaceContainerLowest = role("surface-container-1"),
-            surfaceContainerLow = role("surface-container-2"),
-            surfaceContainer = role("surface-container-3"),
-            surfaceContainerHigh = role("surface-container-4"),
-            surfaceContainerHighest = role("surface-container-5"),
-            profit = role("profit"),
-            loss = role("loss"),
-            warning = role("warning"),
-        )
+
+        // پالت رنگی Zed Secure (تم روشن پیش‌فرض با کنتراست بالا و کارت‌های پاستلی)
+        return if (theme == ThemeId.LIGHT) {
+            KumihoColors(
+                theme = theme,
+                accent = accent,
+                // رنگ اصلی: بنفش تیره Zed Secure
+                primary = Color(0xFF2D1657),
+                onPrimary = Color(0xFFFFFFFF),
+                primaryContainer = Color(0xFFE3DEFF),
+                onPrimaryContainer = Color(0xFF2D1657),
+                surfaceTint = Color(0xFF2D1657),
+                inversePrimary = Color(0xFFAEEA3D),
+                primarySurface = Color(0xFF2D1657),
+                primaryLine = Color(0xFFAEEA3D),
+                // رنگ مکمل / فعال: سبز لیمویی نئونی Zed Secure
+                secondary = Color(0xFFAEEA3D),
+                onSecondary = Color(0xFF1A2800),
+                secondaryContainer = Color(0xFFCCF2EF),
+                onSecondaryContainer = Color(0xFF0A3F3A),
+                // رنگ سوم: صورتی پاستلی و زرشکی تیره
+                tertiary = Color(0xFF5E0B35),
+                onTertiary = Color(0xFFFFFFFF),
+                tertiaryContainer = Color(0xFFF9DCEB),
+                onTertiaryContainer = Color(0xFF5E0B35),
+                // پس‌زمینه کرم روشن و متن تیره
+                background = Color(0xFFF7F5EE),
+                onSurface = Color(0xFF1C1628),
+                outline = Color(0xFFC8C2D6),
+                outlineVariant = Color(0xFFE2DCEE),
+                outlineSoft = Color(0xFFECE8F5),
+                // سطوح و کارت‌های پاستلی
+                surfaceContainerLowest = Color(0xFFFFFFFF),
+                surfaceContainerLow = Color(0xFFCCF2EF),
+                surfaceContainer = Color(0xFFE3DEFF),
+                surfaceContainerHigh = Color(0xFFFDE4DC),
+                surfaceContainerHighest = Color(0xFFDCE8FF),
+                // رنگ‌های وضعیت
+                profit = Color(0xFF7CB305),
+                loss = Color(0xFFB3261E),
+                warning = Color(0xFFD97706),
+            )
+        } else {
+            // تم تیره و OLED هماهنگ با هویت بنفش و لیمویی Zed Secure
+            val isOled = theme == ThemeId.OLED
+            KumihoColors(
+                theme = theme,
+                accent = accent,
+                primary = Color(0xFFAEEA3D),
+                onPrimary = Color(0xFF182600),
+                primaryContainer = Color(0xFF2D1657),
+                onPrimaryContainer = Color(0xFFE3DEFF),
+                surfaceTint = Color(0xFFAEEA3D),
+                inversePrimary = Color(0xFF2D1657),
+                primarySurface = Color(0xFF2D1657),
+                primaryLine = Color(0xFFAEEA3D),
+                secondary = Color(0xFF80CBC4),
+                onSecondary = Color(0xFF003733),
+                secondaryContainer = Color(0xFF1E3A3A),
+                onSecondaryContainer = Color(0xFFCCF2EF),
+                tertiary = Color(0xFFF48FB1),
+                onTertiary = Color(0xFF5E0B35),
+                tertiaryContainer = Color(0xFF3E1C33),
+                onTertiaryContainer = Color(0xFFF9DCEB),
+                background = if (isOled) Color(0xFF000000) else Color(0xFF120D1D),
+                onSurface = Color(0xFFF4F1FA),
+                outline = Color(0xFF4A3F63),
+                outlineVariant = Color(0xFF2E2542),
+                outlineSoft = Color(0xFF241C36),
+                surfaceContainerLowest = if (isOled) Color(0xFF0A0810) else Color(0xFF191326),
+                surfaceContainerLow = Color(0xFF211834),
+                surfaceContainer = Color(0xFF2A1E42),
+                surfaceContainerHigh = Color(0xFF342552),
+                surfaceContainerHighest = Color(0xFF3E2D61),
+                profit = Color(0xFFAEEA3D),
+                loss = Color(0xFFF28B82),
+                warning = Color(0xFFFFB74D),
+            )
+        }
     }
 
     /** Maps the Go palette JSON object to [KumihoColors]. */
